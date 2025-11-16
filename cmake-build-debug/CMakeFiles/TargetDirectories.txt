@@ -1,0 +1,3 @@
+D:/Кирилл/Desktop/ВШЭ дз/АиАЯ 2 курс/SET3/A2iadd/cmake-build-debug/CMakeFiles/A2iadd.dir
+D:/Кирилл/Desktop/ВШЭ дз/АиАЯ 2 курс/SET3/A2iadd/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Кирилл/Desktop/ВШЭ дз/АиАЯ 2 курс/SET3/A2iadd/cmake-build-debug/CMakeFiles/rebuild_cache.dir

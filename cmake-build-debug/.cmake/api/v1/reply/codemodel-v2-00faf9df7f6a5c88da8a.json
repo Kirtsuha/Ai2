@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "A2iadd",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "A2iadd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-A2iadd-Debug-5f88121ca54ba70097b0.json",
+					"name" : "A2iadd",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/\u041a\u0438\u0440\u0438\u043b\u043b/Desktop/\u0412\u0428\u042d \u0434\u0437/\u0410\u0438\u0410\u042f 2 \u043a\u0443\u0440\u0441/SET3/A2iadd/cmake-build-debug",
+		"source" : "D:/\u041a\u0438\u0440\u0438\u043b\u043b/Desktop/\u0412\u0428\u042d \u0434\u0437/\u0410\u0438\u0410\u042f 2 \u043a\u0443\u0440\u0441/SET3/A2iadd"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
